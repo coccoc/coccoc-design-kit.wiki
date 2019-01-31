@@ -18,23 +18,26 @@ Allows us to communicate with users in easily understood ways.
 
 ***
 
+
 # 📚 Principles
 Design principles help teams make design decisions that reflect their values. 
 
 ### Unified
 Each piece is part of an ecosystem and should contribute positively to the system at scale. There should be no isolated features or outliers.
 
-###Iconic
+### Iconic
 About both design and functionality. Our work should speak boldly and clearly to this focus.
 
-###Conversational
+### Conversational
 Allows us to communicate with users in easily understood ways.
+
 
 ***
 
+
 # 📝 Tone of voice
 
-###Clear
+### Clear
 Often, the words used are software problems and not people problems. Pay attention to verbs. A verb is an action word, it tends to be the most powerful part of your sentence. In a perfect world it will relate to some action to the user.
 
 For clarity we remove the technical terms and put the action in the context of the user.
